@@ -1,55 +1,55 @@
-https://www.youtube.com/watch?v=VJ38wSFbM3A
-https://thinkster.io/tutorials/angular-rails/adding-css-styles
-https://github.com/airbnb/javascript/tree/master/react
-https://github.com/airbnb/javascript/tree/master/react#parentheses
-https://code.angularjs.org/1.0.8/docs/guide/directive#reasonsbehindthecompilelinkseparation
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
-http://2ality.com/2011/05/semicolon-insertion.html
-http://backbonejs.org/
-http://getbootstrap.com/
-https://thinkster.io/tutorials/build-a-real-world-react-redux-application
-https://reactjs.org/docs/react-component.html#mounting-componentdidmount
-https://reactjs.org/docs/react-component.html#componentwillunmount
-https://reactjs.org/docs/composition-vs-inheritance.html#dynamic-children
-https://reactjs.org/docs/context.html
-https://reactjs.org/blog/2018/06/07/you-probably-dont-need-derived-state.html
-https://reactjs.org/blog/2018/10/01/create-react-app-v2.html
-https://thinkster.io/tutorials/understanding-react-state/creating-a-component-with-state
-https://thinkster.io/tutorials/create-a-react-component
-http://2ality.com/2012/09/expressions-vs-statements.html
-https://github.com/facebook/create-react-app
-https://en.wikipedia.org/wiki/Finite-state_machine
-https://thinkster.io/tutorials/getting-started-with-react
-https://www.git-scm.com/docs/git-clone
-https://github.com/reduxjs/react-redux
-https://github.com/GoThinkster/react-redux-realworld-example-app
-https://github.com/gothinkster/realworld
-https://github.com/gothinkster/react-redux-realworld-example-app/wiki
-https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076
-https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
-https://www.w3schools.com/js/js_reserved.asp
-https://stackoverflow.com/questions/12703214/javascript-difference-between-a-statement-and-an-expression
-http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/
-https://reactjs.org/docs/jsx-in-depth.html#javascript-expressions
-https://reactjs.org/docs/legacy-context.html#referencing-context-in-stateless-function-components
-https://reactjs.org/docs/components-and-props.html#mixins
-https://reactjs.org/docs/components-and-props.html#prop-validation
-http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
-https://reactjs.org/docs/react-without-es6.html
-https://reactjs.org/docs/react-component.html
-https://reactjs.org/docs/react-component.html#getinitialstate
-https://blog.andrewray.me/reactjs-for-stupid-people/
-https://www.npmjs.com/package/redux
-https://reactjs.org/docs/refs-and-the-dom.html#the-ref-string-attribute
-http://jasonjl.me/blog/2015/04/18/rendering-list-of-elements-in-react-with-jsx/
-https://facebook.github.io/create-react-app/docs/running-tests
-https://developers.google.com/web/tools/workbox/
-https://reactjs.org/docs/react-component.html#setstate
-http://internet-map.net/
-https://reactjs.org/tutorial/tutorial.html
-http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/
-http://busypeoples.github.io/post/react-component-lifecycle/
-https://thinkster.io/tutorials/what-exactly-is-react
-https://reactjs.org/blog/2013/06/05/why-react.html
-https://www.quora.com/Why-do-I-have-to-use-className-instead-of-class-in-ReactJs-components-done-in-JSX-JSX-is-preprocessed-so-shouldnt-that-conversion-happen-when-JSX-is-converted-to-JavaScript
+1. https://www.youtube.com/watch?v=VJ38wSFbM3A
+1. https://thinkster.io/tutorials/angular-rails/adding-css-styles
+1. https://github.com/airbnb/javascript/tree/master/react
+1. https://github.com/airbnb/javascript/tree/master/react#parentheses
+1. https://code.angularjs.org/1.0.8/docs/guide/directive#reasonsbehindthecompilelinkseparation
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+1. http://2ality.com/2011/05/semicolon-insertion.html
+1. http://backbonejs.org/
+1. http://getbootstrap.com/
+1. https://thinkster.io/tutorials/build-a-real-world-react-redux-application
+1. https://reactjs.org/docs/react-component.html#mounting-componentdidmount
+1. https://reactjs.org/docs/react-component.html#componentwillunmount
+1. https://reactjs.org/docs/composition-vs-inheritance.html#dynamic-children
+1. https://reactjs.org/docs/context.html
+1. https://reactjs.org/blog/2018/06/07/you-probably-dont-need-derived-state.html
+1. https://reactjs.org/blog/2018/10/01/create-react-app-v2.html
+1. https://thinkster.io/tutorials/understanding-react-state/creating-a-component-with-state
+1. https://thinkster.io/tutorials/create-a-react-component
+1. http://2ality.com/2012/09/expressions-vs-statements.html
+1. https://github.com/facebook/create-react-app
+1. https://en.wikipedia.org/wiki/Finite-state_machine
+1. https://thinkster.io/tutorials/getting-started-with-react
+1. https://www.git-scm.com/docs/git-clone
+1. https://github.com/reduxjs/react-redux
+1. https://github.com/GoThinkster/react-redux-realworld-example-app
+1. https://github.com/gothinkster/realworld
+1. https://github.com/gothinkster/react-redux-realworld-example-app/wiki
+1. https://medium.com/@mweststrate/how-to-safely-use-react-context-b7e343eff076
+1. https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+1. https://www.w3schools.com/js/js_reserved.asp
+1. https://stackoverflow.com/questions/12703214/javascript-difference-between-a-statement-and-an-expression
+1. http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/
+1. https://reactjs.org/docs/jsx-in-depth.html#javascript-expressions
+1. https://reactjs.org/docs/legacy-context.html#referencing-context-in-stateless-function-components
+1. https://reactjs.org/docs/components-and-props.html#mixins
+1. https://reactjs.org/docs/components-and-props.html#prop-validation
+1. http://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
+1. https://reactjs.org/docs/react-without-es6.html
+1. https://reactjs.org/docs/react-component.html
+1. https://reactjs.org/docs/react-component.html#getinitialstate
+1. https://blog.andrewray.me/reactjs-for-stupid-people/
+1. https://www.npmjs.com/package/redux
+1. https://reactjs.org/docs/refs-and-the-dom.html#the-ref-string-attribute
+1. http://jasonjl.me/blog/2015/04/18/rendering-list-of-elements-in-react-with-jsx/
+1. https://facebook.github.io/create-react-app/docs/running-tests
+1. https://developers.google.com/web/tools/workbox/
+1. https://reactjs.org/docs/react-component.html#setstate
+1. http://internet-map.net/
+1. https://reactjs.org/tutorial/tutorial.html
+1. http://javascriptissexy.com/understand-javascripts-this-with-clarity-and-master-it/
+1. http://busypeoples.github.io/post/react-component-lifecycle/
+1. https://thinkster.io/tutorials/what-exactly-is-react
+1. https://reactjs.org/blog/2013/06/05/why-react.html
+1. https://www.quora.com/Why-do-I-have-to-use-className-instead-of-class-in-ReactJs-components-done-in-JSX-JSX-is-preprocessed-so-shouldnt-that-conversion-happen-when-JSX-is-converted-to-JavaScript
