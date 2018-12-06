@@ -1,3 +1,6 @@
+
+1. https://thinkster.io/tutorials/build-a-real-world-react-redux-application
+1. https://github.com/GoThinkster/react-redux-realworld-example-app
 1. https://www.youtube.com/watch?v=VJ38wSFbM3A
 1. https://thinkster.io/tutorials/angular-rails/adding-css-styles
 1. https://github.com/airbnb/javascript/tree/master/react
